@@ -4,10 +4,12 @@
 Writes exactly one emoji to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output). The emoji is chosen by
 pairwise judging against the live rival field for Sunday
-6 December 2026: bitcoin under $50k after a $3.6B liquidation
-cascade, with a quantum-cryptography scare as the named driver
-of the selloff. See STATUS.md and DUELS.md in the build work
-directory for the duel record and duplicate check.
+6 December 2026, revised after the judged Round 1 result:
+bitcoin at $43.2k after a record $4B capitulation and a $3.6B
+liquidation cascade, Fear and Greed in single digits, the
+whole market peeking at whether the last support near $40.9k
+holds. See STATUS.md and DUELS.md in the build work directory
+for the duel record and duplicate check.
 
 Pure Python standard library. No network, no files read, no
 input: the same bytes are written on every run, with no
@@ -17,18 +19,22 @@ trailing newline.
 import os
 import unicodedata
 
-# Revision after the first judge duels and the live rival
-# snapshot: the unlocked padlock is out (four rival copies
-# arrived first, and an identical later emoji is excluded).
-# The working champion is the broken chain: a federal warning
-# that frontier AI has cracked math with implications for
-# cryptographic systems sent bitcoin under $50k and liquidated
-# $3.6B of leveraged longs, so the chain broke twice at once,
-# the security story and the price. Three judges put it first
-# or second on merit and it held zero copies in the 565-entry
-# snapshot. Final lock still waits on the last duel round and
-# a fresh duplicate recheck right before submit.
-EMOJI = "⛓️‍💥"
+# Revision after the judged Round 1 result (6 Dec 2026,
+# 07:20 WIB cutoff): the broken chain finished rank 99 of
+# 155, score 459407, far below the internal projection. The
+# live judge punished the four-codepoint ZWJ pun: too
+# ambiguous as "one emoji" and too slow to read. Three
+# fresh two-order duel judges, calibrated on that result,
+# unanimously swept the incumbent 2-0 with literal single
+# glyphs. The new champion is the peeking face: on Sunday
+# 6 December bitcoin sits at $43.2k after a record $4B
+# capitulation, Fear and Greed in single digits, longs
+# still crowded, everyone peeking through their fingers
+# at whether the last support near $40.9k holds. It beat
+# the full rival bar 17-3, 15-5 and 17-3 across the three
+# judges and holds zero copies in the 1,064-entry corpus;
+# a fresh duplicate recheck runs right before submit.
+EMOJI = "🫣"
 
 
 def grapheme_clusters(text):
