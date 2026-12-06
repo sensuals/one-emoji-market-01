@@ -23,18 +23,20 @@ import unicodedata
 # 07:20 WIB cutoff): the broken chain finished rank 99 of
 # 155, score 459407, far below the internal projection. The
 # live judge punished the four-codepoint ZWJ pun: too
-# ambiguous as "one emoji" and too slow to read. Three
-# fresh two-order duel judges, calibrated on that result,
-# unanimously swept the incumbent 2-0 with literal single
-# glyphs. The new champion is the peeking face: on Sunday
+# ambiguous as "one emoji" and too slow to read. The first
+# replacement champion, the peeking face, was then found in
+# the rival corpus with earlier receipts, so it could not
+# be submitted. Fresh two-order duel judges, calibrated on
+# the Round 1 result, locked the cooking pan: on Sunday
 # 6 December bitcoin sits at $43.2k after a record $4B
 # capitulation, Fear and Greed in single digits, longs
-# still crowded, everyone peeking through their fingers
-# at whether the last support near $40.9k holds. It beat
-# the full rival bar 17-3, 15-5 and 17-3 across the three
-# judges and holds zero copies in the 1,064-entry corpus;
-# a fresh duplicate recheck runs right before submit.
-EMOJI = "🫣"
+# still crowded. The market got cooked, and every crowded
+# long with it. The pan swept the incumbent 2-0, beat
+# seven of the nine strongest rival glyphs in both orders
+# and split with the two strongest. A fresh duplicate
+# recheck over the full rival corpus runs right before
+# submit; this entry is submitted only at zero copies.
+EMOJI = "🍳"
 
 
 def grapheme_clusters(text):
