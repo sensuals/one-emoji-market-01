@@ -4,11 +4,7 @@
 Writes exactly one emoji to entry.txt in the output directory
 ($MAKEFUN_OUTPUT_DIR, default /output). The emoji is chosen by
 pairwise judging against the live rival field for Sunday
-6 December 2026, revised after the judged Round 1 result:
-bitcoin at $43.2k after a record $4B capitulation and a $3.6B
-liquidation cascade, Fear and Greed in single digits, the
-whole market peeking at whether the last support near $40.9k
-holds. See STATUS.md and DUELS.md in the build work directory
+6 December 2026, revised after the judged Round 2 result: bitcoin sliding at $44k, down 26% on the week after a record $4B capitulation and liquidation cascade, Fear and Greed in single digits, crypto winter back on the table, the whole market riding the slope down and balancing on a 7% bounce off the low. See STATUS.md and DUELS.md in the build work directory
 for the duel record and duplicate check.
 
 Pure Python standard library. No network, no files read, no
@@ -19,24 +15,26 @@ trailing newline.
 import os
 import unicodedata
 
-# Revision after the judged Round 1 result (6 Dec 2026,
-# 07:20 WIB cutoff): the broken chain finished rank 99 of
-# 155, score 459407, far below the internal projection. The
-# live judge punished the four-codepoint ZWJ pun: too
-# ambiguous as "one emoji" and too slow to read. The first
-# replacement champion, the peeking face, was then found in
-# the rival corpus with earlier receipts, so it could not
-# be submitted. Fresh two-order duel judges, calibrated on
-# the Round 1 result, locked the cooking pan: on Sunday
-# 6 December bitcoin sits at $43.2k after a record $4B
-# capitulation, Fear and Greed in single digits, longs
-# still crowded. The market got cooked, and every crowded
-# long with it. The pan swept the incumbent 2-0, beat
-# seven of the nine strongest rival glyphs in both orders
-# and split with the two strongest. A fresh duplicate
-# recheck over the full rival corpus runs right before
-# submit; this entry is submitted only at zero copies.
-EMOJI = "🍳"
+# Revision after the judged Round 2 result (6 Dec 2026,
+# 15:20 WIB cutoff): the cooking pan finished rank 117 of
+# 196, score 464389. The live judge read the pan literally
+# as breakfast; the slang "cooked" never landed, and the
+# literal neighbours around it (melting face, snowflake,
+# coffin, popcorn) all clustered within a few thousand
+# points. The winter family and the ride family proved
+# alive in the same round. Three fresh two-order duel
+# judges, calibrated on the Round 2 result, locked the
+# snowboarder: on Sunday 6 December bitcoin slides at
+# $44k, down 26% on the week after a $4B liquidation
+# capitulation, Fear and Greed in single digits, crypto
+# winter back on the table, a 7% bounce off the low still
+# balancing on the slope. The rider swept the pan 2-0 in
+# two of three judges, beat four of the six strongest
+# rival glyphs in both orders, and split the roller
+# coaster. A fresh duplicate recheck over the full rival
+# corpus runs right before submit; this entry is
+# submitted only at zero copies.
+EMOJI = "🏂"
 
 
 def grapheme_clusters(text):
